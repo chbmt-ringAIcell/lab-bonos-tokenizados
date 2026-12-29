@@ -1,0 +1,50 @@
+{
+  "Header": {
+    "DTI": "DRWQ6LCDD",
+    "DTIType": 1,
+    "templateVersion": "v2.0.0"
+  },
+  "Informative": {
+    "LongName": "USDC",
+    "OrigLangLongName": "",
+    "ShortNames": [
+      {
+        "ShortName": "USDC",
+        "OrigLangShortName": ""
+      }
+    ],
+    "UnitMultiplier": "1000000000000000000",
+    "IssuerIdentifiers": [
+      {
+        "IssuerIdentifierType": "LEI",
+        "IssuerIdentifierValue": "969500OYUDADGZKCR583"
+      }
+    ],
+    "MaintainerIdentifiers": [],
+    "IssuerName": "CIRCLE INTERNET FINANCIAL EUROPE SAS",
+    "IssuerOriginalLanguageLongName": "",
+    "DigitalAssetExternalIdentifiers": [
+      {
+        "DigitalAssetExternalIdentifierType": "ISIN",
+        "DigitalAssetExternalIdentifierValue": "XTTJWK5QTRK6"
+      }
+    ],
+    "DTIExternalIdentifiers": []
+  },
+  "Normative": {
+    "ProtocolDistributedLedger": "H4K1BNMBR"
+  },
+  "Metadata": {
+    "recVersion": "<locked>",
+    "recDateTime": "<locked>",
+    "Provisional": "<locked>",
+    "Private": "<locked>",
+    "Disputed": "<locked>",
+    "Deleted": "<locked>",
+    "statusDate": "<locked>",
+    "Certified": "<locked>",
+    "Issued": "<locked>",
+    "Lapsed": "<locked>",
+    "Retired": "<locked>"
+  }
+}
