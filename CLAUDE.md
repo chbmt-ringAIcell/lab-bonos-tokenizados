@@ -17,7 +17,12 @@ Laboratorio de aprendizaje y pieza de portfolio. Modela un bono tokenizado de pr
 ## Mensajes ISO 20022
 - Paquete: Settlement and Reconciliation, catálogo de iso20022.org, actualizado el 17/03/2026.
 - sese.023 instrucción · sese.024 estado · sese.025 confirmación · sese.020 pedido de cancelación · sese.027 estado de la cancelación (confirmar estos dos contra el XSD).
-- Versiones usadas: completar al bajar los XSD (por ejemplo sese.023.001.XX).
+- Versiones usadas:
+sese.020.001.09.xsd   pedido de cancelación      
+sese.023.001.13.xsd   instrucción
+sese.024.001.14.xsd   estado
+sese.025.001.13.xsd   confirmación
+sese.027.001.09.xsd   respuesta a la cancelación
 
 ## Stack
 Python 3 · SQLite solo agregar, con hash encadenado · lxml o xmlschema · pytest con casos de rechazo · línea de comandos.
