@@ -1,0 +1,18 @@
+{
+  "nota": "FICTICIO: identificadores y emisor inventados, sin valor",
+  "emisor": "Aitomatic S.A.",
+  "lei": "TEST00BONOFICTICIO09",
+  "isin": "QZTESTBONO17",
+  "dti_bono": "TSTBND01B",
+  "dti_efectivo": "TSTCSH01G",
+  "dli": "TSTLDG01F",
+  "moneda": "USD",
+  "nominal": 10000000,
+  "denominacion_minima": 1000,
+  "cupon_anual_pct": 8,
+  "pagos_por_anio": 2,
+  "base_de_calculo": "30/360",
+  "emision": "2027-01-04",
+  "vencimiento": "2029-01-04",
+  "regla_dia_no_habil": "pagar el hábil siguiente, sin interés extra"
+}
